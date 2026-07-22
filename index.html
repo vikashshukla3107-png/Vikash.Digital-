@@ -1,0 +1,452 @@
+<!DOCTYPE html><html class="scroll-smooth dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Vikash.Digital - Smart Digital Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-tertiary-fixed-variant": "#444749",
+                "background": "#f8f9ff",
+                "on-tertiary-fixed": "#191c1e",
+                "surface-container-low": "#eff4ff",
+                "inverse-surface": "#213145",
+                "tertiary-fixed": "#e0e3e5",
+                "on-tertiary-container": "#848789",
+                "on-primary": "#ffffff",
+                "surface-container": "#e5eeff",
+                "inverse-on-surface": "#eaf1ff",
+                "on-background": "#0b1c30",
+                "error": "#ba1a1a",
+                "on-primary-fixed": "#001c3a",
+                "on-secondary-fixed-variant": "#095300",
+                "error-container": "#ffdad6",
+                "surface-bright": "#f8f9ff",
+                "secondary-container": "#38fe13",
+                "primary": "#000613",
+                "on-error-container": "#93000a",
+                "surface-container-lowest": "#ffffff",
+                "tertiary": "#040607",
+                "secondary-fixed": "#79ff5b",
+                "primary-fixed-dim": "#afc8f0",
+                "surface-container-high": "#dce9ff",
+                "primary-container": "#001f3f",
+                "on-surface": "#0b1c30",
+                "on-primary-container": "#6f88ad",
+                "secondary": "#106e00",
+                "secondary-fixed-dim": "#2ae500",
+                "tertiary-container": "#1c1f21",
+                "surface-container-highest": "#d3e4fe",
+                "primary-fixed": "#d4e3ff",
+                "surface-tint": "#476083",
+                "on-surface-variant": "#43474e",
+                "on-error": "#ffffff",
+                "inverse-primary": "#afc8f0",
+                "on-secondary": "#ffffff",
+                "on-secondary-container": "#107100",
+                "outline": "#74777f",
+                "on-primary-fixed-variant": "#2f486a",
+                "tertiary-fixed-dim": "#c4c7c9",
+                "outline-variant": "#c4c6cf",
+                "on-secondary-fixed": "#022100",
+                "surface-variant": "#d3e4fe",
+                "surface-dim": "#cbdbf5",
+                "surface": "#f8f9ff",
+                "on-tertiary": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "stack-lg": "32px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "stack-sm": "8px",
+                "margin-desktop": "64px",
+                "stack-md": "16px",
+                "section-gap": "120px",
+                "margin-mobile": "20px"
+        },
+        "fontFamily": {
+                "headline-md": [
+                        "Montserrat"
+                ],
+                "headline-lg": [
+                        "Montserrat"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "headline-xl": [
+                        "Montserrat"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-xl-mobile": [
+                        "Montserrat"
+                ]
+        },
+        "fontSize": {
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-xl": [
+                        "60px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-xl-mobile": [
+                        "40px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .neon-glow:hover {
+            box-shadow: 0px 0px 15px rgba(255, 107, 0, 0.4);
+            border-top: 2px solid #ff6b00;
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+        .neon-text-glow {
+            text-shadow: 0 0 10px rgba(255, 107, 0, 0.5);
+        }
+        .bg-pattern {
+            background-image: radial-gradient(#d4e3ff 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+      </style>
+</head>
+<body class="bg-background dark:bg-gray-900 text-on-background dark:text-gray-100 font-body-md antialiased overflow-x-hidden">
+<!-- 3D Canvas Background Animation -->
+<div class="canvas-container fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+  <canvas id="animation-canvas" class="w-full h-full object-cover opacity-30 dark:opacity-40"></canvas>
+</div>
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-gray-900/90 backdrop-blur-md shadow-sm dark:shadow-none border-b-0 border-b dark:border-gray-800">
+<div class="max-w-container-max mx-auto px-margin-desktop flex justify-between items-center h-20">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-blue-500" href="#">Vikash.Digital</a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-on-surface dark:text-gray-300 hover:text-orange-500 transition-colors duration-300 font-label-sm text-label-sm" href="#services">Services</a>
+<a class="text-on-surface dark:text-gray-300 hover:text-orange-500 transition-colors duration-300 font-label-sm text-label-sm" href="#case-studies">Case Studies</a>
+<a class="text-on-surface dark:text-gray-300 hover:text-orange-500 transition-colors duration-300 font-label-sm text-label-sm" href="#blog">Blog</a>
+<a class="text-on-surface dark:text-gray-300 hover:text-orange-500 transition-colors duration-300 font-label-sm text-label-sm" href="#contact">Contact</a>
+<a class="bg-orange-500 text-white px-6 py-3 rounded-xl font-label-sm text-label-sm hover:shadow-[0_0_15px_rgba(255,107,0,0.4)] transition-all duration-300 scale-95 active:scale-90 flex items-center gap-2" href="#contact">
+                    Get Started <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<button class="md:hidden text-primary dark:text-gray-100">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto min-h-[921px] flex flex-col justify-center items-center text-center bg-pattern dark:bg-none">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-background dark:to-gray-900 z-0 pointer-events-none"></div>
+<div class="relative z-10 max-w-4xl space-y-stack-lg animate-fade-in-up">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-high dark:bg-gray-800 border border-outline-variant/30 font-label-sm text-label-sm text-primary dark:text-blue-400 mb-4">
+<span class="w-2 h-2 rounded-full bg-orange-500 animate-pulse"></span>
+                Premium Tech-Forward Agency
+            </div>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary dark:text-white leading-tight">
+                Smart Digital Solutions for Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-blue-300">Business Growth</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-gray-400 max-w-2xl mx-auto">
+                Leverage AI automation and expert digital marketing to scale your small business. We build the systems so you can focus on growth.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center pt-8">
+<a class="bg-orange-500 text-white font-label-sm text-label-sm px-8 py-4 rounded-xl shadow-[0_0_15px_rgba(255,107,0,0.4)] hover:shadow-[0_0_25px_rgba(255,107,0,0.6)] transition-all duration-300 flex items-center justify-center gap-2" href="#contact">
+                    Get Started <span class="material-symbols-outlined">rocket_launch</span>
+</a>
+<a class="border border-primary dark:border-gray-600 text-primary dark:text-gray-300 hover:bg-primary/5 dark:hover:bg-gray-800 font-label-sm text-label-sm px-8 py-4 rounded-xl transition-all duration-300 flex items-center justify-center" href="#services">
+                    Explore Services
+                </a>
+</div>
+</div>
+</header>
+<!-- Services Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest dark:bg-gray-800/50" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-white">Our Expertise</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400 max-w-2xl mx-auto">Comprehensive digital solutions engineered for performance and scalability.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="bg-surface dark:bg-gray-900 rounded-2xl p-8 shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none neon-glow flex flex-col gap-4 border border-transparent dark:border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-surface-container dark:bg-gray-800 flex items-center justify-center text-primary dark:text-blue-500 mb-2">
+<span class="material-symbols-outlined text-3xl">language</span>
+</div>
+<h3 class="font-headline-md text-xl font-bold text-primary dark:text-white">Website Building</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">High-performance sites that convert visitors into loyal customers.</p>
+<div class="mt-auto pt-4 flex gap-2 flex-wrap">
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Web Dev</span>
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">UI/UX</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface dark:bg-gray-900 rounded-2xl p-8 shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none neon-glow flex flex-col gap-4 border border-transparent dark:border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-surface-container dark:bg-gray-800 flex items-center justify-center text-primary dark:text-blue-500 mb-2">
+<span class="material-symbols-outlined text-3xl">smart_toy</span>
+</div>
+<h3 class="font-headline-md text-xl font-bold text-primary dark:text-white">AI Agent &amp; Automation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Custom AI solutions for 24/7 efficiency and streamlined operations.</p>
+<div class="mt-auto pt-4 flex gap-2 flex-wrap">
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Automation</span>
+<span class="px-3 py-1 rounded-full bg-orange-500/20 text-orange-500 font-label-sm text-[11px]">AI</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface dark:bg-gray-900 rounded-2xl p-8 shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none neon-glow flex flex-col gap-4 border border-transparent dark:border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-surface-container dark:bg-gray-800 flex items-center justify-center text-primary dark:text-blue-500 mb-2">
+<span class="material-symbols-outlined text-3xl">forum</span>
+</div>
+<h3 class="font-headline-md text-xl font-bold text-primary dark:text-white">WhatsApp Automation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Scale your customer engagement automatically and personally.</p>
+<div class="mt-auto pt-4 flex gap-2 flex-wrap">
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Messaging</span>
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">CRM</span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface dark:bg-gray-900 rounded-2xl p-8 shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none neon-glow flex flex-col gap-4 border border-transparent dark:border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-surface-container dark:bg-gray-800 flex items-center justify-center text-primary dark:text-blue-500 mb-2">
+<span class="material-symbols-outlined text-3xl">ads_click</span>
+</div>
+<h3 class="font-headline-md text-xl font-bold text-primary dark:text-white">Google Ads</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Targeted search traffic that drives high-intent sales.</p>
+<div class="mt-auto pt-4 flex gap-2 flex-wrap">
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">SEM</span>
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">PPC</span>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface dark:bg-gray-900 rounded-2xl p-8 shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none neon-glow flex flex-col gap-4 border border-transparent dark:border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-surface-container dark:bg-gray-800 flex items-center justify-center text-primary dark:text-blue-500 mb-2">
+<span class="material-symbols-outlined text-3xl">campaign</span>
+</div>
+<h3 class="font-headline-md text-xl font-bold text-primary dark:text-white">Facebook Ads</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Maximize your social reach and return on ad spend.</p>
+<div class="mt-auto pt-4 flex gap-2 flex-wrap">
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Social</span>
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Paid Media</span>
+</div>
+</div>
+<!-- Service 6 -->
+<div class="bg-surface dark:bg-gray-900 rounded-2xl p-8 shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none neon-glow flex flex-col gap-4 border border-transparent dark:border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-surface-container dark:bg-gray-800 flex items-center justify-center text-primary dark:text-blue-500 mb-2">
+<span class="material-symbols-outlined text-3xl">video_camera_front</span>
+</div>
+<h3 class="font-headline-md text-xl font-bold text-primary dark:text-white">UGC Ad Creation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Authentic, user-generated content that builds brand trust.</p>
+<div class="mt-auto pt-4 flex gap-2 flex-wrap">
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Content</span>
+<span class="px-3 py-1 rounded-full bg-surface-dim dark:bg-gray-800 text-primary dark:text-blue-400 font-label-sm text-[11px]">Video</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust / Case Studies Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-primary dark:bg-gray-950 text-on-primary relative overflow-hidden" id="case-studies"><div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/40 via-gray-950 to-gray-950 pointer-events-none"></div><div class="max-w-container-max mx-auto relative z-10"><div class="text-center mb-16 space-y-4"><h2 class="font-headline-lg text-headline-lg text-on-primary dark:text-white">Proven Results</h2><p class="font-body-md text-body-md text-on-primary-container dark:text-gray-400 max-w-2xl mx-auto">We don't just promise, we deliver measurable growth through data-driven strategies.</p></div><div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-16"><div class="space-y-8"><div class="bg-surface-tint/10 dark:bg-gray-900 p-8 rounded-2xl border border-secondary-fixed-dim/20 dark:border-secondary-fixed-dim/10 backdrop-blur-sm"><div class="font-headline-xl text-headline-xl text-secondary-fixed-dim neon-text-glow mb-2">300%</div><p class="font-body-lg text-body-lg text-on-primary-container dark:text-gray-300">Average ROI Increase</p></div><div class="bg-surface-tint/10 dark:bg-gray-900 p-8 rounded-2xl border border-secondary-fixed-dim/20 dark:border-secondary-fixed-dim/10 backdrop-blur-sm"><div class="font-headline-xl text-headline-xl text-secondary-fixed-dim neon-text-glow mb-2">50+</div><p class="font-body-lg text-body-lg text-on-primary-container dark:text-gray-300">Businesses Scaled Locally</p></div></div><div class="bg-inverse-surface dark:bg-gray-900 p-10 rounded-3xl shadow-2xl border border-outline/10 dark:border-gray-800"><div class="flex text-secondary-fixed-dim mb-6"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span></div><p class="font-body-lg text-body-lg italic text-on-primary dark:text-gray-300 mb-8 leading-relaxed">"The WhatsApp automation alone saved us 20 hours a week. Vikash.Digital completely transformed our online presence and converted traffic we didn't even know we had."</p><div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center font-bold text-white">RK</div><div><div class="font-label-sm text-label-sm text-on-primary dark:text-white">Rajesh Kumar</div><div class="font-body-sm text-sm text-on-primary-container dark:text-gray-400">E-commerce Owner</div></div></div></div></div><div class="grid grid-cols-1 md:grid-cols-2 gap-gutter"><div class="bg-surface-tint/5 dark:bg-gray-900/50 p-8 rounded-2xl border border-outline/10 dark:border-gray-800"><div class="flex text-secondary-fixed-dim mb-4"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span></div><p class="font-body-md text-body-md text-on-primary-container dark:text-gray-300 mb-6">"Their AI Lead Gen system is a game changer. We've seen a 40% increase in qualified leads within the first month of implementation."</p><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-orange-500 flex items-center justify-center font-bold text-white text-xs">AS</div><div><div class="font-label-sm text-sm text-on-primary dark:text-white">Ananya Sharma</div><div class="text-xs text-on-primary-container dark:text-gray-400">SaaS Founder</div></div></div></div><div class="bg-surface-tint/5 dark:bg-gray-900/50 p-8 rounded-2xl border border-outline/10 dark:border-gray-800"><div class="flex text-secondary-fixed-dim mb-4"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span></div><p class="font-body-md text-body-md text-on-primary-container dark:text-gray-300 mb-6">"Our Google Ads performance skyrocketed. The cost per acquisition dropped by half while our sales volume doubled. Highly recommended!"</p><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center font-bold text-white text-xs">RM</div><div><div class="font-label-sm text-sm text-on-primary dark:text-white">Rahul Mehta</div><div class="text-xs text-on-primary-container dark:text-gray-400">Local Business Owner</div></div></div></div></div></div></section>
+<!-- Blog Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest dark:bg-gray-900" id="blog">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-white mb-2">Insights</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Latest strategies in digital growth.</p>
+</div>
+<a class="hidden md:flex text-primary dark:text-blue-400 font-label-sm text-label-sm hover:text-orange-500 transition-colors items-center gap-1" href="#">
+                    View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Blog Card 1 -->
+<article class="bg-surface dark:bg-gray-800 rounded-2xl overflow-hidden shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none group hover:shadow-[0px_20px_40px_rgba(0,31,63,0.08)] transition-all duration-300 border dark:border-gray-700">
+<div class="w-full h-48 bg-cover bg-center bg-surface-container" data-alt="A modern, minimalist workspace with a sleek laptop displaying a data dashboard, soft natural lighting coming from a side window, highlighting a modern tech-forward aesthetic with subtle neon green accents." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAlQuT6Fag9nigIobcEW3YfKnQYHZtpvTSGwzoU_gVd9BonjsJhhrHaapDwM8oHoiaCcPFDx2mqvrzv8gEQupa-KgQsGhAVp30o2mffdJ7EvG5XbeUg-J07dXqYzE7_NQoKn02qN8Oh-K0-PBvAYcRLf7pSJ8pHYxjebztqmXN-tQKnusrzIg6-UMVlP14aZIKmLpLeeRykfYHQ8Rx9TckTXhTHB587ELFKd5_z54e3SP30aExphS7nmdWOtRyHRbvAhbrz-u7iV2dt&quot;);"></div>
+<div class="p-6">
+<span class="text-xs font-label-sm text-blue-500 uppercase tracking-wider mb-2 block">Automation</span>
+<h3 class="font-headline-md text-lg text-primary dark:text-white mb-3 group-hover:text-orange-500 transition-colors">How AI Agents Are Redefining Customer Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400 line-clamp-2">Learn how implementing 24/7 AI chatbots can drastically reduce response times and increase customer satisfaction.</p>
+</div>
+</article>
+<!-- Blog Card 2 -->
+<article class="bg-surface dark:bg-gray-800 rounded-2xl overflow-hidden shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none group hover:shadow-[0px_20px_40px_rgba(0,31,63,0.08)] transition-all duration-300 border dark:border-gray-700">
+<div class="w-full h-48 bg-cover bg-center bg-surface-container" data-alt="A close up of a smartphone screen showing a vibrant, high-converting social media ad campaign interface, held by a professional hand, soft blurred office background, modern light-mode tech vibe." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCWtM2xYIcYTDitwYICNxjaJOjTEiYjL_fBEA-i2Y5a5CqIgpsBfrdnsSSq_HgNoDRcX5AfajDj2XoC0JtmzIqr-XzTZqo-aNjjFPtmf8BGmIRs32gBXGxKbq4rfswLflOfGsfefj8yShZUpe2Jls-OF2E1UiUaxGA0ktrJwhGVr-CGalcbj1GgF-jbXXHq3NjcQ7pKLr_aR_6cNOFIERz4RNzPkMkw2GeYMPEdRrcYBhkYPbhvuCshOyXJNskDYDBmCpvGjsElQgtX&quot;);"></div>
+<div class="p-6">
+<span class="text-xs font-label-sm text-blue-500 uppercase tracking-wider mb-2 block">Marketing</span>
+<h3 class="font-headline-md text-lg text-primary dark:text-white mb-3 group-hover:text-orange-500 transition-colors">The Anatomy of a High-Converting Facebook Ad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400 line-clamp-2">Discover the key elements that turn casual scrollers into paying customers in our latest paid media breakdown.</p>
+</div>
+</article>
+<!-- Blog Card 3 -->
+<article class="bg-surface dark:bg-gray-800 rounded-2xl overflow-hidden shadow-[0px_10px_30px_rgba(0,31,63,0.04)] dark:shadow-none group hover:shadow-[0px_20px_40px_rgba(0,31,63,0.08)] transition-all duration-300 border dark:border-gray-700">
+<div class="w-full h-48 bg-cover bg-center bg-surface-container" data-alt="A clean, abstract 3d rendering of web development elements floating in space, wireframes, code snippets, and UI components in a crisp white and navy blue palette with neon green highlights." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAjdNLCw4EdWtofnSLCQqDLOPWKjDRsfb2VpwNdFqP4pK0SymMaqzMDqDI4WUjgTugTf1_237Ya00PwAEOP0nKzhi8t590BegSNFhCbeUXftNygElYyTZzGbKLYH0I_RVI6zuvsWJgJ6459dm7mNTaKQQBFJlZwLJhMVqla65tJ7CZVpTChCf1na6B00xZhzSvSRu0R0LCCEV_2cz_3NV8wxqgWlmFOfIqiZDVyc0DrO7hhfBnadMOobDHcTkfkdWCtTCIhNUFDWKq0&quot;);"></div>
+<div class="p-6">
+<span class="text-xs font-label-sm text-blue-500 uppercase tracking-wider mb-2 block">Web Dev</span>
+<h3 class="font-headline-md text-lg text-primary dark:text-white mb-3 group-hover:text-orange-500 transition-colors">Speed Kills (Your Conversions): Why Site Performance Matters</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400 line-clamp-2">A deep dive into core web vitals and why every millisecond counts when designing modern enterprise websites.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Contact / Inquiry Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container dark:bg-gray-800/50" id="contact">
+<div class="max-w-4xl mx-auto">
+<div class="bg-surface dark:bg-gray-900 p-8 md:p-12 rounded-[2rem] shadow-[0px_20px_40px_rgba(0,31,63,0.08)] dark:shadow-none border dark:border-gray-800">
+<div class="text-center mb-10">
+<h2 class="font-headline-lg text-headline-lg text-primary dark:text-white mb-3">Start Your Growth Journey</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-gray-400">Fill out the form below and our team will get back to you within 24 hours.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Name -->
+<div>
+<label class="block font-label-sm text-label-sm text-primary dark:text-gray-300 mb-2" for="name">Full Name</label>
+<input class="w-full bg-background dark:bg-gray-800 border border-outline-variant dark:border-gray-700 text-on-background dark:text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all" id="name" placeholder="Jane Doe" type="text">
+</div>
+<!-- Business Type -->
+<div>
+<label class="block font-label-sm text-label-sm text-primary dark:text-gray-300 mb-2" for="business">Business Name</label>
+<input class="w-full bg-background dark:bg-gray-800 border border-outline-variant dark:border-gray-700 text-on-background dark:text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all" id="business" placeholder="Your Company Ltd." type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Email -->
+<div>
+<label class="block font-label-sm text-label-sm text-primary dark:text-gray-300 mb-2" for="email">Email Address</label>
+<input class="w-full bg-background dark:bg-gray-800 border border-outline-variant dark:border-gray-700 text-on-background dark:text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all" id="email" placeholder="jane@company.com" type="email">
+</div>
+<!-- Contact Number -->
+<div>
+<label class="block font-label-sm text-label-sm text-primary dark:text-gray-300 mb-2" for="phone">Contact Number</label>
+<input class="w-full bg-background dark:bg-gray-800 border border-outline-variant dark:border-gray-700 text-on-background dark:text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all" id="phone" placeholder="+91 00000 00000" type="tel">
+</div>
+</div>
+<!-- Service Dropdown -->
+<div>
+<label class="block font-label-sm text-label-sm text-primary dark:text-gray-300 mb-2" for="service">Service Interested In</label>
+<select class="w-full bg-background dark:bg-gray-800 border border-outline-variant dark:border-gray-700 text-on-background dark:text-white rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all appearance-none" id="service">
+<option disabled="" selected="" value="">Select a service...</option>
+<option value="website">Website Building</option>
+<option value="ai">AI Agent &amp; Automation</option>
+<option value="whatsapp">WhatsApp Automation</option>
+<option value="google_ads">Google Ads Management</option>
+<option value="fb_ads">Facebook Ads Management</option>
+<option value="ugc">UGC Ad Creation</option>
+</select>
+</div>
+<div class="pt-4">
+<button class="w-full bg-orange-500 text-white font-headline-md text-lg font-bold py-4 rounded-xl shadow-[0_0_15px_rgba(255,107,0,0.4)] hover:shadow-[0_0_25px_rgba(255,107,0,0.6)] transition-all duration-300 transform hover:scale-[1.01] active:scale-[0.99]" type="submit">
+                            Submit Inquiry
+                        </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-gray-950 w-full py-stack-lg flat border-t dark:border-gray-900">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-2 space-y-4">
+<div class="font-headline-md text-headline-md font-bold text-blue-500">Vikash.Digital</div>
+<p class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 max-w-sm">
+                    Smart digital solutions engineered for modern businesses ready to scale.
+                </p>
+<div class="pt-4 space-y-2">
+<a class="flex items-center gap-2 text-on-primary dark:text-gray-300 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="tel:+917828108980">
+<span class="material-symbols-outlined text-sm">call</span> +91 7828108980
+                    </a>
+<a class="flex items-center gap-2 text-on-primary dark:text-gray-300 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="mailto:hello@vikash.digital">
+<span class="material-symbols-outlined text-sm">mail</span> hello@vikash.digital
+                    </a>
+</div>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-primary dark:text-white mb-4 uppercase tracking-wider opacity-50">Quick Links</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="#services">Services</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="#case-studies">Case Studies</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="#blog">Blog</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-primary dark:text-white mb-4 uppercase tracking-wider opacity-50">Legal</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-400 hover:text-orange-500 transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-4 border-t border-on-primary/10 dark:border-gray-800 mt-8 pt-8 text-center">
+<p class="font-body-md text-body-md text-on-primary-fixed-variant dark:text-gray-500 opacity-60">© 2024 Vikash.Digital. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<!-- SideNavBar (Floating WhatsApp) -->
+<a class="fixed bottom-margin-mobile right-margin-mobile z-50 flex items-center justify-center text-white rounded-full w-16 h-16 shadow-[0_0_15px_rgba(255,107,0,0.4)] hover:scale-110 transition-transform duration-300 animate-[bounce_3s_infinite] cursor-pointer group" href="https://wa.me/917828108980" rel="noopener noreferrer" target="_blank" title="Contact Support on WhatsApp" style="background-color: rgb(37, 211, 102); box-shadow: rgba(37, 211, 102, 0.4) 0px 0px 15px;"><svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg><div class="absolute right-full mr-4 bg-primary text-on-primary dark:bg-gray-800 dark:text-white px-3 py-1.5 rounded-lg text-sm font-label-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">WhatsApp Us</div></a>
+
+
+<script type="module" src="./main.js"></script>
+</body></html>
